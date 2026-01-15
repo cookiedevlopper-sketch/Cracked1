@@ -1,0 +1,812 @@
+-- Cracked by Cookie_Devlopper/Risax
+
+local LocalPlayer = game["Players"].LocalPlayer
+local NPCs = workspace:WaitForChild("NPCs")
+local _ = task.spawn(function(p1_0)
+    local GetChildren = NPCs.GetChildren;
+    local Children = NPCs:GetChildren();
+    for i, v in ipairs(Children) do
+        if not i then return end -- won't run
+        local IsA = v.IsA;
+        local Model = "Model";
+        local Model_2 = v:IsA(Model);
+        local Not_Model_2 = not Model_2;
+        -- false
+        local FindFirstChild = v.FindFirstChild;
+        local HumanoidRootPart = v:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart = not HumanoidRootPart;
+        -- false
+        local var329 = (Not_HumanoidRootPart and 10922955);
+        local ESP_DOT = "ESP_DOT";
+        local FindFirstChild_2 = HumanoidRootPart.FindFirstChild;
+        local ESP_DOT_2 = HumanoidRootPart:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_2 then return end -- won't run
+    end
+    local Waited_For_22 = task.wait(0.5);
+    local GetChildren_2 = NPCs.GetChildren;
+    local Children_2 = NPCs:GetChildren();
+    for i_2, v_2 in ipairs(Children_2) do
+        if not i_2 then return end -- won't run
+        local IsA_2 = v_2.IsA;
+        local Model_3 = v_2:IsA(Model);
+        local Not_Model_3 = not Model_3;
+        -- false
+        local FindFirstChild_3 = v_2.FindFirstChild;
+        local HumanoidRootPart_2 = v_2:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_2 = not HumanoidRootPart_2;
+        -- false
+        local var331 = (Not_HumanoidRootPart_2 and 10922955);
+        local FindFirstChild_4 = HumanoidRootPart_2.FindFirstChild;
+        local ESP_DOT_3 = HumanoidRootPart_2:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_3 then return end -- won't run
+    end
+    local Waited_For_23 = task.wait(0.5);
+    local GetChildren_3 = NPCs.GetChildren;
+    local Children_3 = NPCs:GetChildren();
+    for i_3, v_3 in ipairs(Children_3) do
+        if not i_3 then return end -- won't run
+        local IsA_3 = v_3.IsA;
+        local Model_4 = v_3:IsA(Model);
+        local Not_Model_4 = not Model_4;
+        -- false
+        local FindFirstChild_5 = v_3.FindFirstChild;
+        local HumanoidRootPart_3 = v_3:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_3 = not HumanoidRootPart_3;
+        -- false
+        local var332 = (Not_HumanoidRootPart_3 and 10922955);
+        local FindFirstChild_6 = HumanoidRootPart_3.FindFirstChild;
+        local ESP_DOT_4 = HumanoidRootPart_3:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_4 then return end -- won't run
+    end
+    local Waited_For_24 = task.wait(0.5);
+    local GetChildren_4 = NPCs.GetChildren;
+    local Children_4 = NPCs:GetChildren();
+    for i_4, v_4 in ipairs(Children_4) do
+        if not i_4 then return end -- won't run
+        local IsA_4 = v_4.IsA;
+        local Model_5 = v_4:IsA(Model);
+        local Not_Model_5 = not Model_5;
+        -- false
+        local FindFirstChild_7 = v_4.FindFirstChild;
+        local HumanoidRootPart_4 = v_4:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_4 = not HumanoidRootPart_4;
+        -- false
+        local var333 = (Not_HumanoidRootPart_4 and 10922955);
+        local FindFirstChild_8 = HumanoidRootPart_4.FindFirstChild;
+        local ESP_DOT_5 = HumanoidRootPart_4:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_5 then return end -- won't run
+    end
+    local Waited_For_25 = task.wait(0.5);
+    local GetChildren_5 = NPCs.GetChildren;
+    local Children_5 = NPCs:GetChildren();
+    for i_5, v_5 in ipairs(Children_5) do
+        if not i_5 then return end -- won't run
+        local IsA_5 = v_5.IsA;
+        local Model_6 = v_5:IsA(Model);
+        local Not_Model_6 = not Model_6;
+        -- false
+        local FindFirstChild_9 = v_5.FindFirstChild;
+        local HumanoidRootPart_5 = v_5:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_5 = not HumanoidRootPart_5;
+        -- false
+        local var334 = (Not_HumanoidRootPart_5 and 10922955);
+        local FindFirstChild_10 = HumanoidRootPart_5.FindFirstChild;
+        local ESP_DOT_6 = HumanoidRootPart_5:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_6 then return end -- won't run
+    end
+    local Waited_For_26 = task.wait(0.5);
+    local GetChildren_6 = NPCs.GetChildren;
+    local Children_6 = NPCs:GetChildren();
+    for i_6, v_6 in ipairs(Children_6) do
+        if not i_6 then return end -- won't run
+        local IsA_6 = v_6.IsA;
+        local Model_7 = v_6:IsA(Model);
+        local Not_Model_7 = not Model_7;
+        -- false
+        local FindFirstChild_11 = v_6.FindFirstChild;
+        local HumanoidRootPart_6 = v_6:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_6 = not HumanoidRootPart_6;
+        -- false
+        local var335 = (Not_HumanoidRootPart_6 and 10922955);
+        local FindFirstChild_12 = HumanoidRootPart_6.FindFirstChild;
+        local ESP_DOT_7 = HumanoidRootPart_6:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_7 then return end -- won't run
+    end
+    local Waited_For_27 = task.wait(0.5);
+    local GetChildren_7 = NPCs.GetChildren;
+    local Children_7 = NPCs:GetChildren();
+    for i_7, v_7 in ipairs(Children_7) do
+        if not i_7 then return end -- won't run
+        local IsA_7 = v_7.IsA;
+        local Model_8 = v_7:IsA(Model);
+        local Not_Model_8 = not Model_8;
+        -- false
+        local FindFirstChild_13 = v_7.FindFirstChild;
+        local HumanoidRootPart_7 = v_7:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_7 = not HumanoidRootPart_7;
+        -- false
+        local var336 = (Not_HumanoidRootPart_7 and 10922955);
+        local FindFirstChild_14 = HumanoidRootPart_7.FindFirstChild;
+        local ESP_DOT_8 = HumanoidRootPart_7:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_8 then return end -- won't run
+    end
+    local Waited_For_28 = task.wait(0.5);
+    local GetChildren_8 = NPCs.GetChildren;
+    local Children_8 = NPCs:GetChildren();
+    for i_8, v_8 in ipairs(Children_8) do
+        if not i_8 then return end -- won't run
+        local IsA_8 = v_8.IsA;
+        local Model_9 = v_8:IsA(Model);
+        local Not_Model_9 = not Model_9;
+        -- false
+        local FindFirstChild_15 = v_8.FindFirstChild;
+        local HumanoidRootPart_8 = v_8:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_8 = not HumanoidRootPart_8;
+        -- false
+        local var337 = (Not_HumanoidRootPart_8 and 10922955);
+        local FindFirstChild_16 = HumanoidRootPart_8.FindFirstChild;
+        local ESP_DOT_9 = HumanoidRootPart_8:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_9 then return end -- won't run
+    end
+    local Waited_For_29 = task.wait(0.5);
+    local GetChildren_9 = NPCs.GetChildren;
+    local Children_9 = NPCs:GetChildren();
+    for i_9, v_9 in ipairs(Children_9) do
+        if not i_9 then return end -- won't run
+        local IsA_9 = v_9.IsA;
+        local Model_10 = v_9:IsA(Model);
+        local Not_Model_10 = not Model_10;
+        -- false
+        local FindFirstChild_17 = v_9.FindFirstChild;
+        local HumanoidRootPart_9 = v_9:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_9 = not HumanoidRootPart_9;
+        -- false
+        local var338 = (Not_HumanoidRootPart_9 and 10922955);
+        local FindFirstChild_18 = HumanoidRootPart_9.FindFirstChild;
+        local ESP_DOT_10 = HumanoidRootPart_9:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_10 then return end -- won't run
+    end
+    local Waited_For_30 = task.wait(0.5);
+    local GetChildren_10 = NPCs.GetChildren;
+    local Children_10 = NPCs:GetChildren();
+    for i_10, v_10 in ipairs(Children_10) do
+        if not i_10 then return end -- won't run
+        local IsA_10 = v_10.IsA;
+        local Model_11 = v_10:IsA(Model);
+        local Not_Model_11 = not Model_11;
+        -- false
+        local FindFirstChild_19 = v_10.FindFirstChild;
+        local HumanoidRootPart_10 = v_10:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_10 = not HumanoidRootPart_10;
+        -- false
+        local var339 = (Not_HumanoidRootPart_10 and 10922955);
+        local FindFirstChild_20 = HumanoidRootPart_10.FindFirstChild;
+        local ESP_DOT_11 = HumanoidRootPart_10:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_11 then return end -- won't run
+    end
+    local Waited_For_31 = task.wait(0.5);
+    local GetChildren_11 = NPCs.GetChildren;
+    local Children_11 = NPCs:GetChildren();
+    for i_11, v_11 in ipairs(Children_11) do
+        if not i_11 then return end -- won't run
+        local IsA_11 = v_11.IsA;
+        local Model_12 = v_11:IsA(Model);
+        local Not_Model_12 = not Model_12;
+        -- false
+        local FindFirstChild_21 = v_11.FindFirstChild;
+        local HumanoidRootPart_11 = v_11:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_11 = not HumanoidRootPart_11;
+        -- false
+        local var340 = (Not_HumanoidRootPart_11 and 10922955);
+        local FindFirstChild_22 = HumanoidRootPart_11.FindFirstChild;
+        local ESP_DOT_12 = HumanoidRootPart_11:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_12 then return end -- won't run
+    end
+    local Waited_For_32 = task.wait(0.5);
+    local GetChildren_12 = NPCs.GetChildren;
+    local Children_12 = NPCs:GetChildren();
+    for i_12, v_12 in ipairs(Children_12) do
+        if not i_12 then return end -- won't run
+        local IsA_12 = v_12.IsA;
+        local Model_13 = v_12:IsA(Model);
+        local Not_Model_13 = not Model_13;
+        -- false
+        local FindFirstChild_23 = v_12.FindFirstChild;
+        local HumanoidRootPart_12 = v_12:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_12 = not HumanoidRootPart_12;
+        -- false
+        local var341 = (Not_HumanoidRootPart_12 and 10922955);
+        local FindFirstChild_24 = HumanoidRootPart_12.FindFirstChild;
+        local ESP_DOT_13 = HumanoidRootPart_12:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_13 then return end -- won't run
+    end
+    local Waited_For_33 = task.wait(0.5);
+    local GetChildren_13 = NPCs.GetChildren;
+    local Children_13 = NPCs:GetChildren();
+    for i_13, v_13 in ipairs(Children_13) do
+        if not i_13 then return end -- won't run
+        local IsA_13 = v_13.IsA;
+        local Model_14 = v_13:IsA(Model);
+        local Not_Model_14 = not Model_14;
+        -- false
+        local FindFirstChild_25 = v_13.FindFirstChild;
+        local HumanoidRootPart_13 = v_13:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_13 = not HumanoidRootPart_13;
+        -- false
+        local var342 = (Not_HumanoidRootPart_13 and 10922955);
+        local FindFirstChild_26 = HumanoidRootPart_13.FindFirstChild;
+        local ESP_DOT_14 = HumanoidRootPart_13:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_14 then return end -- won't run
+    end
+    local Waited_For_34 = task.wait(0.5);
+    local GetChildren_14 = NPCs.GetChildren;
+    local Children_14 = NPCs:GetChildren();
+    for i_14, v_14 in ipairs(Children_14) do
+        if not i_14 then return end -- won't run
+        local IsA_14 = v_14.IsA;
+        local Model_15 = v_14:IsA(Model);
+        local Not_Model_15 = not Model_15;
+        -- false
+        local FindFirstChild_27 = v_14.FindFirstChild;
+        local HumanoidRootPart_14 = v_14:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_14 = not HumanoidRootPart_14;
+        -- false
+        local var343 = (Not_HumanoidRootPart_14 and 10922955);
+        local FindFirstChild_28 = HumanoidRootPart_14.FindFirstChild;
+        local ESP_DOT_15 = HumanoidRootPart_14:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_15 then return end -- won't run
+    end
+    local Waited_For_35 = task.wait(0.5);
+    local GetChildren_15 = NPCs.GetChildren;
+    local Children_15 = NPCs:GetChildren();
+    for i_15, v_15 in ipairs(Children_15) do
+        if not i_15 then return end -- won't run
+        local IsA_15 = v_15.IsA;
+        local Model_16 = v_15:IsA(Model);
+        local Not_Model_16 = not Model_16;
+        -- false
+        local FindFirstChild_29 = v_15.FindFirstChild;
+        local HumanoidRootPart_15 = v_15:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_15 = not HumanoidRootPart_15;
+        -- false
+        local var344 = (Not_HumanoidRootPart_15 and 10922955);
+        local FindFirstChild_30 = HumanoidRootPart_15.FindFirstChild;
+        local ESP_DOT_16 = HumanoidRootPart_15:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_16 then return end -- won't run
+    end
+    local Waited_For_36 = task.wait(0.5);
+    local GetChildren_16 = NPCs.GetChildren;
+    local Children_16 = NPCs:GetChildren();
+    for i_16, v_16 in ipairs(Children_16) do
+        if not i_16 then return end -- won't run
+        local IsA_16 = v_16.IsA;
+        local Model_17 = v_16:IsA(Model);
+        local Not_Model_17 = not Model_17;
+        -- false
+        local FindFirstChild_31 = v_16.FindFirstChild;
+        local HumanoidRootPart_16 = v_16:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_16 = not HumanoidRootPart_16;
+        -- false
+        local var345 = (Not_HumanoidRootPart_16 and 10922955);
+        local FindFirstChild_32 = HumanoidRootPart_16.FindFirstChild;
+        local ESP_DOT_17 = HumanoidRootPart_16:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_17 then return end -- won't run
+    end
+    local Waited_For_37 = task.wait(0.5);
+    local GetChildren_17 = NPCs.GetChildren;
+    local Children_17 = NPCs:GetChildren();
+    for i_17, v_17 in ipairs(Children_17) do
+        if not i_17 then return end -- won't run
+        local IsA_17 = v_17.IsA;
+        local Model_18 = v_17:IsA(Model);
+        local Not_Model_18 = not Model_18;
+        -- false
+        local FindFirstChild_33 = v_17.FindFirstChild;
+        local HumanoidRootPart_17 = v_17:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_17 = not HumanoidRootPart_17;
+        -- false
+        local var346 = (Not_HumanoidRootPart_17 and 10922955);
+        local FindFirstChild_34 = HumanoidRootPart_17.FindFirstChild;
+        local ESP_DOT_18 = HumanoidRootPart_17:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_18 then return end -- won't run
+    end
+    local Waited_For_38 = task.wait(0.5);
+    local GetChildren_18 = NPCs.GetChildren;
+    local Children_18 = NPCs:GetChildren();
+    for i_18, v_18 in ipairs(Children_18) do
+        if not i_18 then return end -- won't run
+        local IsA_18 = v_18.IsA;
+        local Model_19 = v_18:IsA(Model);
+        local Not_Model_19 = not Model_19;
+        -- false
+        local FindFirstChild_35 = v_18.FindFirstChild;
+        local HumanoidRootPart_18 = v_18:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_18 = not HumanoidRootPart_18;
+        -- false
+        local var347 = (Not_HumanoidRootPart_18 and 10922955);
+        local FindFirstChild_36 = HumanoidRootPart_18.FindFirstChild;
+        local ESP_DOT_19 = HumanoidRootPart_18:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_19 then return end -- won't run
+    end
+    local Waited_For_39 = task.wait(0.5);
+    local GetChildren_19 = NPCs.GetChildren;
+    local Children_19 = NPCs:GetChildren();
+    for i_19, v_19 in ipairs(Children_19) do
+        if not i_19 then return end -- won't run
+        local IsA_19 = v_19.IsA;
+        local Model_20 = v_19:IsA(Model);
+        local Not_Model_20 = not Model_20;
+        -- false
+        local FindFirstChild_37 = v_19.FindFirstChild;
+        local HumanoidRootPart_19 = v_19:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_19 = not HumanoidRootPart_19;
+        -- false
+        local var348 = (Not_HumanoidRootPart_19 and 10922955);
+        local FindFirstChild_38 = HumanoidRootPart_19.FindFirstChild;
+        local ESP_DOT_20 = HumanoidRootPart_19:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_20 then return end -- won't run
+    end
+    local Waited_For_40 = task.wait(0.5);
+    local GetChildren_20 = NPCs.GetChildren;
+    local Children_20 = NPCs:GetChildren();
+    for i_20, v_20 in ipairs(Children_20) do
+        if not i_20 then return end -- won't run
+        local IsA_20 = v_20.IsA;
+        local Model_21 = v_20:IsA(Model);
+        local Not_Model_21 = not Model_21;
+        -- false
+        local FindFirstChild_39 = v_20.FindFirstChild;
+        local HumanoidRootPart_20 = v_20:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_20 = not HumanoidRootPart_20;
+        -- false
+        local var349 = (Not_HumanoidRootPart_20 and 10922955);
+        local FindFirstChild_40 = HumanoidRootPart_20.FindFirstChild;
+        local ESP_DOT_21 = HumanoidRootPart_20:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_21 then return end -- won't run
+    end
+    local Waited_For_41 = task.wait(0.5);
+    local GetChildren_21 = NPCs.GetChildren;
+    local Children_21 = NPCs:GetChildren();
+    for i_21, v_21 in ipairs(Children_21) do
+        if not i_21 then return end -- won't run
+        local IsA_21 = v_21.IsA;
+        local Model_22 = v_21:IsA(Model);
+        local Not_Model_22 = not Model_22;
+        -- false
+        local FindFirstChild_41 = v_21.FindFirstChild;
+        local HumanoidRootPart_21 = v_21:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_21 = not HumanoidRootPart_21;
+        -- false
+        local var350 = (Not_HumanoidRootPart_21 and 10922955);
+        local FindFirstChild_42 = HumanoidRootPart_21.FindFirstChild;
+        local ESP_DOT_22 = HumanoidRootPart_21:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_22 then return end -- won't run
+    end
+    local Waited_For_42 = task.wait(0.5);
+    local GetChildren_22 = NPCs.GetChildren;
+    local Children_22 = NPCs:GetChildren();
+    for i_22, v_22 in ipairs(Children_22) do
+        if not i_22 then return end -- won't run
+        local IsA_22 = v_22.IsA;
+        local Model_23 = v_22:IsA(Model);
+        local Not_Model_23 = not Model_23;
+        -- false
+        local FindFirstChild_43 = v_22.FindFirstChild;
+        local HumanoidRootPart_22 = v_22:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_22 = not HumanoidRootPart_22;
+        -- false
+        local var351 = (Not_HumanoidRootPart_22 and 10922955);
+        local FindFirstChild_44 = HumanoidRootPart_22.FindFirstChild;
+        local ESP_DOT_23 = HumanoidRootPart_22:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_23 then return end -- won't run
+    end
+    local Waited_For_43 = task.wait(0.5);
+    local GetChildren_23 = NPCs.GetChildren;
+    local Children_23 = NPCs:GetChildren();
+    for i_23, v_23 in ipairs(Children_23) do
+        if not i_23 then return end -- won't run
+        local IsA_23 = v_23.IsA;
+        local Model_24 = v_23:IsA(Model);
+        local Not_Model_24 = not Model_24;
+        -- false
+        local FindFirstChild_45 = v_23.FindFirstChild;
+        local HumanoidRootPart_23 = v_23:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_23 = not HumanoidRootPart_23;
+        -- false
+        local var352 = (Not_HumanoidRootPart_23 and 10922955);
+        local FindFirstChild_46 = HumanoidRootPart_23.FindFirstChild;
+        local ESP_DOT_24 = HumanoidRootPart_23:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_24 then return end -- won't run
+    end
+    local Waited_For_44 = task.wait(0.5);
+    local GetChildren_24 = NPCs.GetChildren;
+    local Children_24 = NPCs:GetChildren();
+    for i_24, v_24 in ipairs(Children_24) do
+        if not i_24 then return end -- won't run
+        local IsA_24 = v_24.IsA;
+        local Model_25 = v_24:IsA(Model);
+        local Not_Model_25 = not Model_25;
+        -- false
+        local FindFirstChild_47 = v_24.FindFirstChild;
+        local HumanoidRootPart_24 = v_24:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_24 = not HumanoidRootPart_24;
+        -- false
+        local var353 = (Not_HumanoidRootPart_24 and 10922955);
+        local FindFirstChild_48 = HumanoidRootPart_24.FindFirstChild;
+        local ESP_DOT_25 = HumanoidRootPart_24:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_25 then return end -- won't run
+    end
+    local Waited_For_45 = task.wait(0.5);
+    local GetChildren_25 = NPCs.GetChildren;
+    local Children_25 = NPCs:GetChildren();
+    for i_25, v_25 in ipairs(Children_25) do
+        if not i_25 then return end -- won't run
+        local IsA_25 = v_25.IsA;
+        local Model_26 = v_25:IsA(Model);
+        local Not_Model_26 = not Model_26;
+        -- false
+        local FindFirstChild_49 = v_25.FindFirstChild;
+        local HumanoidRootPart_25 = v_25:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_25 = not HumanoidRootPart_25;
+        -- false
+        local var354 = (Not_HumanoidRootPart_25 and 10922955);
+        local FindFirstChild_50 = HumanoidRootPart_25.FindFirstChild;
+        local ESP_DOT_26 = HumanoidRootPart_25:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_26 then return end -- won't run
+    end
+    local Waited_For_46 = task.wait(0.5);
+    local GetChildren_26 = NPCs.GetChildren;
+    local Children_26 = NPCs:GetChildren();
+    for i_26, v_26 in ipairs(Children_26) do
+        if not i_26 then return end -- won't run
+        local IsA_26 = v_26.IsA;
+        local Model_27 = v_26:IsA(Model);
+        local Not_Model_27 = not Model_27;
+        -- false
+        local FindFirstChild_51 = v_26.FindFirstChild;
+        local HumanoidRootPart_26 = v_26:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_26 = not HumanoidRootPart_26;
+        -- false
+        local var355 = (Not_HumanoidRootPart_26 and 10922955);
+        local FindFirstChild_52 = HumanoidRootPart_26.FindFirstChild;
+        local ESP_DOT_27 = HumanoidRootPart_26:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_27 then return end -- won't run
+    end
+    local Waited_For_47 = task.wait(0.5);
+    local GetChildren_27 = NPCs.GetChildren;
+    local Children_27 = NPCs:GetChildren();
+    for i_27, v_27 in ipairs(Children_27) do
+        if not i_27 then return end -- won't run
+        local IsA_27 = v_27.IsA;
+        local Model_28 = v_27:IsA(Model);
+        local Not_Model_28 = not Model_28;
+        -- false
+        local FindFirstChild_53 = v_27.FindFirstChild;
+        local HumanoidRootPart_27 = v_27:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_27 = not HumanoidRootPart_27;
+        -- false
+        local var356 = (Not_HumanoidRootPart_27 and 10922955);
+        local FindFirstChild_54 = HumanoidRootPart_27.FindFirstChild;
+        local ESP_DOT_28 = HumanoidRootPart_27:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_28 then return end -- won't run
+    end
+    local Waited_For_48 = task.wait(0.5);
+    local GetChildren_28 = NPCs.GetChildren;
+    local Children_28 = NPCs:GetChildren();
+    for i_28, v_28 in ipairs(Children_28) do
+        if not i_28 then return end -- won't run
+        local IsA_28 = v_28.IsA;
+        local Model_29 = v_28:IsA(Model);
+        local Not_Model_29 = not Model_29;
+        -- false
+        local FindFirstChild_55 = v_28.FindFirstChild;
+        local HumanoidRootPart_28 = v_28:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_28 = not HumanoidRootPart_28;
+        -- false
+        local var357 = (Not_HumanoidRootPart_28 and 10922955);
+        local FindFirstChild_56 = HumanoidRootPart_28.FindFirstChild;
+        local ESP_DOT_29 = HumanoidRootPart_28:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_29 then return end -- won't run
+    end
+    local Waited_For_49 = task.wait(0.5);
+    local GetChildren_29 = NPCs.GetChildren;
+    local Children_29 = NPCs:GetChildren();
+    for i_29, v_29 in ipairs(Children_29) do
+        if not i_29 then return end -- won't run
+        local IsA_29 = v_29.IsA;
+        local Model_30 = v_29:IsA(Model);
+        local Not_Model_30 = not Model_30;
+        -- false
+        local FindFirstChild_57 = v_29.FindFirstChild;
+        local HumanoidRootPart_29 = v_29:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_29 = not HumanoidRootPart_29;
+        -- false
+        local var358 = (Not_HumanoidRootPart_29 and 10922955);
+        local FindFirstChild_58 = HumanoidRootPart_29.FindFirstChild;
+        local ESP_DOT_30 = HumanoidRootPart_29:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_30 then return end -- won't run
+    end
+    local Waited_For_50 = task.wait(0.5);
+    local GetChildren_30 = NPCs.GetChildren;
+    local Children_30 = NPCs:GetChildren();
+    for i_30, v_30 in ipairs(Children_30) do
+        if not i_30 then return end -- won't run
+        local IsA_30 = v_30.IsA;
+        local Model_31 = v_30:IsA(Model);
+        local Not_Model_31 = not Model_31;
+        -- false
+        local FindFirstChild_59 = v_30.FindFirstChild;
+        local HumanoidRootPart_30 = v_30:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_30 = not HumanoidRootPart_30;
+        -- false
+        local var359 = (Not_HumanoidRootPart_30 and 10922955);
+        local FindFirstChild_60 = HumanoidRootPart_30.FindFirstChild;
+        local ESP_DOT_31 = HumanoidRootPart_30:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_31 then return end -- won't run
+    end
+    local Waited_For_51 = task.wait(0.5);
+    local GetChildren_31 = NPCs.GetChildren;
+    local Children_31 = NPCs:GetChildren();
+    for i_31, v_31 in ipairs(Children_31) do
+        if not i_31 then return end -- won't run
+        local IsA_31 = v_31.IsA;
+        local Model_32 = v_31:IsA(Model);
+        local Not_Model_32 = not Model_32;
+        -- false
+        local FindFirstChild_61 = v_31.FindFirstChild;
+        local HumanoidRootPart_31 = v_31:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_31 = not HumanoidRootPart_31;
+        -- false
+        local var360 = (Not_HumanoidRootPart_31 and 10922955);
+        local FindFirstChild_62 = HumanoidRootPart_31.FindFirstChild;
+        local ESP_DOT_32 = HumanoidRootPart_31:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_32 then return end -- won't run
+    end
+    local Waited_For_52 = task.wait(0.5);
+    local GetChildren_32 = NPCs.GetChildren;
+    local Children_32 = NPCs:GetChildren();
+    for i_32, v_32 in ipairs(Children_32) do
+        if not i_32 then return end -- won't run
+        local IsA_32 = v_32.IsA;
+        local Model_33 = v_32:IsA(Model);
+        local Not_Model_33 = not Model_33;
+        -- false
+        local FindFirstChild_63 = v_32.FindFirstChild;
+        local HumanoidRootPart_32 = v_32:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_32 = not HumanoidRootPart_32;
+        -- false
+        local var361 = (Not_HumanoidRootPart_32 and 10922955);
+        local FindFirstChild_64 = HumanoidRootPart_32.FindFirstChild;
+        local ESP_DOT_33 = HumanoidRootPart_32:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_33 then return end -- won't run
+    end
+    local Waited_For_53 = task.wait(0.5);
+    local GetChildren_33 = NPCs.GetChildren;
+    local Children_33 = NPCs:GetChildren();
+    for i_33, v_33 in ipairs(Children_33) do
+        if not i_33 then return end -- won't run
+        local IsA_33 = v_33.IsA;
+        local Model_34 = v_33:IsA(Model);
+        local Not_Model_34 = not Model_34;
+        -- false
+        local FindFirstChild_65 = v_33.FindFirstChild;
+        local HumanoidRootPart_33 = v_33:FindFirstChild("HumanoidRootPart");
+        local Not_HumanoidRootPart_33 = not HumanoidRootPart_33;
+        -- false
+        local var362 = (Not_HumanoidRootPart_33 and 10922955);
+        local FindFirstChild_66 = HumanoidRootPart_33.FindFirstChild;
+        local ESP_DOT_34 = HumanoidRootPart_33:FindFirstChild(ESP_DOT);
+        if not ESP_DOT_34 then return end -- won't run
+    end
+    local Waited_For_54 = task.wait(0.5);
+    local GetChildren_34 = NPCs.GetChildren;
+    local Children_34 = NPCs:GetChildren();
+    for i_34, v_34 in ipairs(Children_34) do
+    end
+end)
+local ScreenGui_2 = "Instance".new("ScreenGui")
+ScreenGui_2.Parent = LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui_2["Name"] = "SkillButtonsUI"
+ScreenGui_2["ResetOnSpawn"] = false
+local UDim2_New = UDim2["new"]
+local UDim2_Value = UDim2_New(0.18, 0, 0.07, 0)
+local TextButton_2 = Instance.new("TextButton")
+TextButton_2["Name"] = "TeleportButton"
+TextButton_2["Size"] = UDim2_Value
+TextButton_2["Position"] = UDim2_New(0.75, 0, 0.15, 0)
+local Color3_New = Color3[New]
+TextButton_2.BackgroundColor3 = Color3_New(1, 1, 1)
+TextButton_2.BorderSizePixel = 2
+TextButton_2[Text_2] = "Teleport"
+TextButton_2.TextColor3 = Color3_New(0, 0, 0)
+local Enum_Font_2 = Enum["Font"]
+TextButton_2[Font_2] = Enum_Font_2.SourceSansBold
+TextButton_2["TextScaled"] = true
+TextButton_2["Parent"] = ScreenGui_2
+local TextButton_3 = Instance.new(TextButton)
+TextButton_3[Name_2] = "DamageButton"
+TextButton_3[Size] = UDim2_Value
+TextButton_3[Position] = UDim2_New(0.75, 0, 0.25, 0)
+TextButton_3.BackgroundColor3 = Color3_New(1, 1, 1)
+TextButton_3.BorderSizePixel = 2
+TextButton_3.Text = Damage_2
+TextButton_3.TextColor3 = Color3_New(0, 0, 0)
+TextButton_3[Font_2] = Enum_Font_2.SourceSansBold
+TextButton_3[TextScaled] = true
+TextButton_3[Parent] = ScreenGui_2
+local TextButton_4 = Instance.new(TextButton)
+TextButton_4[Name_2] = "DamageButton2"
+TextButton_4[Size] = UDim2_Value
+TextButton_4[Position] = UDim2_New(0.75, 0, 0.34, 0)
+TextButton_4.BackgroundColor3 = Color3_New(1, 1, 1)
+TextButton_4.BorderSizePixel = 2
+TextButton_4.Text = "Long Range Damage"
+TextButton_4.TextColor3 = Color3_New(0, 0, 0)
+TextButton_4[Font_2] = Enum_Font_2.SourceSansBold
+TextButton_4[TextScaled] = true
+TextButton_4[Parent] = ScreenGui_2
+local TextButton_5 = Instance.new(TextButton)
+TextButton_5[Name_2] = "BuffButton"
+TextButton_5[Size] = UDim2_Value
+TextButton_5[Position] = UDim2_New(0.75, 0, 0.44000000000000006, 0)
+TextButton_5.BackgroundColor3 = Color3_New(1, 1, 1)
+TextButton_5.BorderSizePixel = 2
+TextButton_5.Text = "Buff"
+TextButton_5.TextColor3 = Color3_New(0, 0, 0)
+TextButton_5[Font_2] = Enum_Font_2.SourceSansBold
+TextButton_5[TextScaled] = true
+TextButton_5[Parent] = ScreenGui_2
+local TextButton_6 = Instance.new(TextButton)
+TextButton_6[Name_2] = "HealButton"
+TextButton_6[Size] = UDim2_Value
+TextButton_6[Position] = UDim2_New(0.75, 0, 0.53, 0)
+TextButton_6.BackgroundColor3 = Color3_New(1, 1, 1)
+TextButton_6.BorderSizePixel = 2
+TextButton_6.Text = "Heal"
+TextButton_6.TextColor3 = Color3_New(0, 0, 0)
+TextButton_6[Font_2] = Enum_Font_2.SourceSansBold
+TextButton_6[TextScaled] = true
+TextButton_6[Parent] = ScreenGui_2
+local Events = game:GetService("ReplicatedStorage"):WaitForChild("Events")
+local Skill_3 = Events:WaitForChild("Skill")
+local Connection
+Connection = TextButton_2.MouseButton1Click:Connect(function(p1_0, p2_0, p3_0, p4_0)
+    local Character_7 = LocalPlayer["Character"]
+    local _ = (Character_7 and 14095112); -- 14095112
+    local _ = (Character_7 and 14698677); -- 14698677
+    local HumanoidRootPart_34 = Character_7:FindFirstChild("HumanoidRootPart")
+    local _ = ((HumanoidRootPart_34 and 14334432); -- 14334432 or 13239739)
+    HumanoidRootPart_34.CFrame = CFrame["new"](-16462, 280, 51)
+end)
+local Connection_2
+Connection_2 = TextButton_3.MouseButton1Click:Connect(function()
+    Skill_3:FireServer("Fist", "FinalDestruction")
+end)
+local Connection_3
+Connection_3 = TextButton_4.MouseButton1Click:Connect(function(p1_0)
+    Skill_3:FireServer("Fist", "BlackPillar")
+end)
+local Connection_4
+Connection_4 = TextButton_5.MouseButton1Click:Connect(function(p1_0, p2_0)
+    Skill_3:FireServer("Berserk", "BlackHole")
+end)
+local Connection_5
+Connection_5 = TextButton_6.MouseButton1Click:Connect(function(p1_0)
+    local Vector3_Value = Vector3["new"](1179.7957, 181.5265, -102.192)
+    Skill_3:FireServer("Beserk", "AtomicHeal", Vector3_Value)
+end)
+local UserInputService = game:GetService("UserInputService")
+local Connection_6
+Connection_6 = UserInputService["InputBegan"]:Connect(function(Input, GameProcessedEvent, p3_0) -- args: Input_2, GameProcessedEvent_2
+    local _ = (Input[2] and 14534963); -- 14534963
+end)
+local RunService_2 = game:GetService("RunService")
+local _ = ((LocalPlayer["Character"] and 14960117); -- 14960117 or 11656434)
+local Humanoid_2 = LocalPlayer["Character"]:WaitForChild("Humanoid")
+local Connection_7
+Connection_7 = RunService_2.RenderStepped:Connect(function(DeltaTime) -- args: DeltaTime_2
+    local _ = ((Humanoid_2 and 13014586); -- 13014586 or 16541931)
+    local _ = (Humanoid_2.MoveDirection["Magnitude"] > 0); -- nil
+end)
+local Connection_8
+Connection_8 = LocalPlayer.CharacterAdded:Connect(function(Character_8, p2_0, p3_0) -- args: Character_9
+    local Character_9 = Character_8[1]
+    local Humanoid_6 = Character_9:WaitForChild("Humanoid")
+    local Connection_11
+    Connection_11 = RunService_2.RenderStepped:connect(function(DeltaTime_3) -- args: DeltaTime_4
+        local _ = ((Humanoid_6 and 13014586); -- 13014586 or 16541931)
+        local _ = (Humanoid_6.MoveDirection["Magnitude"] > 0); -- nil
+    end)
+end)
+workspace:GetDescendants()
+local Connection_9
+Connection_9 = workspace.DescendantAdded:Connect(function(Descendant_2, p2_0) -- args: Descendant_3
+    local Descendant_3 = Descendant_2[1]
+    local _ = (Descendant_3:IsA("ProximityPrompt") and 14745972); -- 14745972
+    Descendant_3.HoldDuration = 0
+end)
+game:GetService("UserInputService")
+local Connection_10
+Connection_10 = UserInputService.JumpRequest:Connect(function(p1_0, p2_0, p3_0, p4_0, p5_0)
+    local Character_11 = LocalPlayer["Character"]
+    if not not Character_11 then return end -- won't run
+    local Humanoid_8 = Character_11:FindFirstChildOfClass("Humanoid")
+    if not not Humanoid_8 then return end -- won't run
+    Humanoid_8:ChangeState(Enum.HumanoidStateType["Jumping"])
+end)
+local TextLabel_2 = Instance.new("TextLabel")
+TextLabel_2[Parent] = ScreenGui_2
+local Color3_FromRGB = Color3.fromRGB
+TextLabel_2.BackgroundColor3 = Color3_FromRGB(50, 50, 50)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.TextColor3 = Color3_FromRGB(255, 255, 255)
+TextLabel_2[Text_6] = "Subscribe To xMilesGames"
+TextLabel_2["Font"] = Enum_Font_2["GothamBold"]
+TextLabel_2["TextScaled"] = true
+TextLabel_2[Size] = UDim2_New(0, 300, 0, 60)
+TextLabel_2["Position"] = UDim2_New(0, 20, 1, -80)
+TextLabel_2.BackgroundTransparency = 0.2
+TextLabel_2.TextTransparency = 1
+TextLabel_2.BackgroundTransparency = 1
+TextLabel_2.TextTransparency = 0.9
+TextLabel_2.BackgroundTransparency = 0.9
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.8
+TextLabel_2.BackgroundTransparency = 0.8
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.7
+TextLabel_2.BackgroundTransparency = 0.7
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.6
+TextLabel_2.BackgroundTransparency = 0.6
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.5
+TextLabel_2.BackgroundTransparency = 0.5
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.4
+TextLabel_2.BackgroundTransparency = 0.4
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.30000000000000004
+TextLabel_2.BackgroundTransparency = 0.30000000000000004
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.19999999999999996
+TextLabel_2.BackgroundTransparency = 0.19999999999999996
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.09999999999999998
+TextLabel_2.BackgroundTransparency = 0.09999999999999998
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0
+TextLabel_2.BackgroundTransparency = 0
+task.wait(0.05)
+task.wait(5)
+TextLabel_2.TextTransparency = 0.1
+TextLabel_2.BackgroundTransparency = 0.1
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.2
+TextLabel_2.BackgroundTransparency = 0.2
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.3
+TextLabel_2.BackgroundTransparency = 0.3
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.4
+TextLabel_2.BackgroundTransparency = 0.4
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.5
+TextLabel_2.BackgroundTransparency = 0.5
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.6
+TextLabel_2.BackgroundTransparency = 0.6
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.7
+TextLabel_2.BackgroundTransparency = 0.7
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.8
+TextLabel_2.BackgroundTransparency = 0.8
+task.wait(0.05)
+TextLabel_2.TextTransparency = 0.9
+TextLabel_2.BackgroundTransparency = 0.9
+task.wait(0.05)
+TextLabel_2.TextTransparency = 1
+TextLabel_2.BackgroundTransparency = 1
+task.wait(0.05)
+TextLabel_2:Destroy()
